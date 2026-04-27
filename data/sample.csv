@@ -1,0 +1,6 @@
+id,name,age,signup_date,is_active,spend
+1,Alice,32,2026-01-03,true,10.5
+2,Bob,,2026-01-04,false,0
+2,Bob,,2026-01-04,false,0
+3,Charlie,not_a_number,2026/01/05,yes,12
+4,,28,2026-01-06,TRUE,
